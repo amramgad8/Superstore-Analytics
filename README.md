@@ -1,121 +1,69 @@
-# 🛍️ Superstore Sales Analysis Project
+<div align="center">
 
-## 📌 Project Overview and Objectives
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/header-dark.svg">
+  <img src=".github/readme/header-light.svg" width="100%" alt="Project header">
+</picture>
 
-This project is the **final project submitted as part of the Digital Egypt Pioneers Initiative (DEPI)**.
-It reflects a **deep analytical study** of retail sales data, showcasing the team's ability to apply business intelligence tools to extract meaningful insights and recommendations.
+<sub><a href="#overview">Overview</a> · <a href="#dataset">Dataset</a> · <a href="#workflow">Workflow</a> · <a href="#dashboards">Dashboards</a> · <a href="#tools">Tools</a> · <a href="#team">Team</a></sub>
 
-The focus is on analyzing and visualizing key business performance metrics for a retail company using Power BI.
-The goal is to derive actionable insights into:
-
-* 🛒 Sales performance
-* 📦 Product effectiveness
-* 👥 Customer behavior
-
-By understanding these factors, the project supports data-driven decision-making and offers strategic recommendations to enhance operations and profitability.
-
----
-
-## 🧠 Problem Statement
-
-Many businesses hold large amounts of data but struggle to convert it into meaningful insights.
-This project tackles that issue by transforming raw Superstore data into a visual and interactive analytical model that helps uncover strengths, weaknesses, trends, and opportunities.
-
----
-
-## 🎯 Objectives
-
-* Understand sales trends and regional performance
-* Identify customer segments and buying behavior
-* Detect high- and low-performing products
-* Provide strategic, data-backed recommendations
-
----
-
-## 📂 Dataset Overview
-
-The dataset represents sales data for a retail company from **March 1, 2015, to December 30, 2018**.
-It includes:
-
-* Transaction records
-* Product details
-* Customer data
-* Location and shipping info
-
-This data allows for deep analysis of trends, performance gaps, and customer preferences.
-
-📸 Dataset Preview: <img src="https://github.com/amramgad8/Superstore-Analytics/blob/main/images/data.png?raw=true" width="600"/>
-
----
-
-## 🔄 Project Workflow
-
-The following visual outlines the major phases followed during the project:
-
-<img src="https://github.com/amramgad8/Superstore-Analytics/blob/main/images/_-%20visual%20selection%20(10).png?raw=true" width="600"/>
-
-### 1. **Data Import**
-
-Collected sales, customer, and product data from multiple sources into Power BI.
-
-### 2. **Data Cleaning**
-
-Removed duplicates, fixed errors, and handled missing values to ensure data accuracy.
-
-### 3. **Data Preprocessing**
-
-Transformed columns, added calculated fields, and ensured proper data types.
-
-<img src="https://github.com/amramgad8/Superstore-Analytics/blob/main/images/Screenshot%202025-05-22%20164621.png?raw=true" width="600"/>
-
-### 4. **Data Modeling**
-
-Created a Star Schema model using:
-
-* Fact table: `Fact_Sales`
-* Dimension tables: `Dim_Date`, `Dim_Product`, `Dim_Customer`, `Dim_Location`
-
-<img src="https://github.com/amramgad8/Superstore-Analytics/blob/main/images/model.png?raw=true" width="600"/>
-
-### 5. **Data Analysis & Visualization**
-
-Built interactive dashboards with KPIs, filters, and visuals for insightful analysis.
-
----
-
-## 📊 Dashboards
-
-Below are sample dashboard views created using Power BI:
-
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github.com/amramgad8/Superstore-Analytics/blob/main/images/Dashboard_1.png?raw=true" alt="Dashboard 1" width="250"/>
-  <img src="https://github.com/amramgad8/Superstore-Analytics/blob/main/images/Dashbord_2.png?raw=true" alt="Dashboard 2" width="250"/>
-  <img src="https://github.com/amramgad8/Superstore-Analytics/blob/main/images/Dashboard_3.png?raw=true" alt="Dashboard 3" width="250"/>
-  <img src="https://github.com/amramgad8/Superstore-Analytics/blob/main/images/Dashboard_4.png?raw=true" alt="Dashboard 4" width="250"/>
 </div>
 
----
+## Overview
 
-## 🛠️ Tools Used
+Final project of the **Digital Egypt Pioneers Initiative (DEPI)**: a Power BI analysis of a retail company's sales data. The project turns raw Superstore data into an interactive analytical model that shows sales performance, product effectiveness and customer behavior, and ends with data-backed recommendations.
 
-* Power BI
-* DAX (Data Analysis Expressions)
-* Star Schema Modeling
+**Objectives**
 
----
+- Understand sales trends and regional performance.
+- Identify customer segments and buying behavior.
+- Detect high- and low-performing products.
+- Provide strategic recommendations.
 
-## 📌 Conclusion
+## Dataset
 
-This Power BI project demonstrates how businesses can transform raw data into strategic insights.
-Through strong modeling and meaningful visualization, we provided clear recommendations to improve decision-making, enhance customer experience, and increase profitability.
+Retail sales from **March 1, 2015 to December 30, 2018**: transactions, products, customers, and location and shipping details.
 
----
+<img src="images/data.png" width="100%" alt="Dataset preview">
 
-## 👥 Team Members
+## Workflow
 
-- 👑 Amr Amgad Adel  
-- Ammar Waleed Saad  
-- Zyad Hani Mohamed  
-- Aya Khaled Abd Fattah  
-- Hana SeragEldeen AbdelAziz  
-- Nora Mohamed Abd Elhalm
+<img src="images/workflow.png" width="100%" alt="Project workflow">
+
+1. **Data import.** Sales, customer and product data loaded into Power BI from multiple sources.
+2. **Data cleaning.** Duplicates removed, errors fixed and missing values handled.
+3. **Preprocessing.** Columns transformed, calculated fields added and data types set.
+4. **Data modeling.** Star schema with the fact table `Fact_Sales` and the dimensions `Dim_Date`, `Dim_Product`, `Dim_Customer` and `Dim_Location`.
+5. **Analysis and visualization.** Interactive dashboards with KPIs and filters.
+
+<table>
+<tr>
+<td width="50%"><b>Preprocessing</b><br><img src="images/preprocessing.png" alt="Data preprocessing in Power Query"></td>
+<td width="50%"><b>Data model</b><br><img src="images/model.png" alt="Star schema model"></td>
+</tr>
+</table>
+
+## Dashboards
+
+<table>
+<tr>
+<td width="50%"><img src="images/dashboard-1.png" alt="Dashboard 1"></td>
+<td width="50%"><img src="images/dashboard-2.png" alt="Dashboard 2"></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/dashboard-3.png" alt="Dashboard 3"></td>
+<td width="50%"><img src="images/dashboard-4.png" alt="Dashboard 4"></td>
+</tr>
+</table>
+
+## Tools
+
+Power BI, DAX (Data Analysis Expressions) and star schema modeling.
+
+## Conclusion
+
+The project shows how raw sales data becomes strategic insight through solid modeling and clear visualization, with recommendations to improve decision-making, customer experience and profitability.
+
+## Team
+
+Amr Amgad Adel · Ammar Waleed Saad · Zyad Hani Mohamed · Aya Khaled Abd Fattah · Hana SeragEldeen AbdelAziz · Nora Mohamed Abd Elhalm
