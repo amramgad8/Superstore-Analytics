@@ -66,4 +66,4 @@ The project shows how raw sales data becomes strategic insight through solid mod
 
 ## Team
 
-Amr Amgad Adel · Ammar Waleed Saad · Zyad Hani Mohamed · Aya Khaled Abd Fattah · Hana SeragEldeen AbdelAziz · Nora Mohamed Abd Elhalm
+Amr Amgad Mashaly · Ammar Waleed Saad · Zyad Hani Mohamed · Aya Khaled Abd Fattah · Hana SeragEldeen AbdelAziz · Nora Mohamed Abd Elhalm
